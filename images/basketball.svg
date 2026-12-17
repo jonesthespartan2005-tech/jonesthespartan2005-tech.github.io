@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300">
+<rect width="420" height="300" fill="#241047"/>
+<circle cx="210" cy="150" r="105" fill="#e8710a" stroke="#111" stroke-width="5"/>
+<path d="M105 150 H315 M210 45 V255 M135 70 Q210 150 135 230 M285 70 Q210 150 285 230" fill="none" stroke="#111" stroke-width="5"/>
+<text x="210" y="288" text-anchor="middle" font-family="Arial" font-size="20" fill="#ffd23f">KING JAMES</text>
+</svg>
