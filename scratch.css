@@ -1,0 +1,19 @@
+/* scratch.css — from-scratch page, no Bootstrap. 4+ styles incl. font-family + font color */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #f5e9c9;
+  background-color: #1a0f2e;
+  background-image: radial-gradient(circle at top, #3b1d6e 0%, #1a0f2e 65%);
+  margin: 0;
+  line-height: 1.6;
+}
+h1 { font-family: Impact, "Arial Black", sans-serif; color: #ffd23f; text-align: center; letter-spacing: 2px; }
+h2 { color: #ff8c42; border-bottom: 2px dashed #ffd23f; }
+a { color: #7ee0ff; }
+a:hover { color: #ffd23f; }.container { width: 860px; max-width: 94%; margin: 0 auto; padding: 20px; }
+.sidebar { float: right; width: 260px; background: rgba(255,255,255,.08); padding: 14px; margin: 0 0 16px 20px; border-radius: 10px; }
+.flex-row { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+.hero { position: relative; text-align: center; padding: 28px 10px 10px; }
+.badge { position: absolute; top: 12px; right: 12px; background: #ffd23f; color: #1a0f2e; padding: 4px 10px; border-radius: 20px; font-weight: bold; }
+.clear { clear: both; }
+img.framed { border: 4px solid #ffd23f; border-radius: 12px; max-width: 100%; }
